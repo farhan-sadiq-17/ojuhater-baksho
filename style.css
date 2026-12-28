@@ -9,6 +9,7 @@ button.active{background:#ffb703;border-color:#ffb703;font-weight:700}
 .result{font-size:26px;font-weight:800;background:#fff7e6;border-radius:18px;padding:22px 16px;min-height:96px;display:flex;align-items:center;justify-content:center;margin:0}
 .funny{color:#6b7280;min-height:24px}
 .spin{background:#ff6b9d;border-color:#ff6b9d;color:#fff;font-size:20px;font-weight:800;padding:14px 34px}
+.spin:disabled{opacity:.6;cursor:wait}
 .share{margin-top:24px;padding:20px;border-radius:18px;background:#f8fafc}
 .share h2{margin:0 0 4px;font-size:20px}
 .share p{color:#6b7280;font-size:14px}
